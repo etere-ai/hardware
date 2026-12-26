@@ -1,0 +1,17 @@
+name: A sentence sounds odd in my language
+description: On the website or in the app.
+title: "[Language] "
+labels: [translation]
+body:
+  - type: input
+    id: where
+    attributes: { label: Where is it?, description: The address of the page, or the screen of the app. }
+    validations: { required: true }
+  - type: textarea
+    id: sentence
+    attributes: { label: What it says now }
+    validations: { required: true }
+  - type: textarea
+    id: better
+    attributes: { label: How you would say it }
+    validations: { required: true }

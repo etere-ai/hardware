@@ -1,0 +1,24 @@
+name: Tell us how a test went
+description: It worked, it did not, or it half worked. All three are useful.
+title: "[Test] "
+labels: [test report]
+body:
+  - type: input
+    id: device
+    attributes: { label: Receiver or radio, description: Maker, exact model and firmware if you know it. }
+    validations: { required: true }
+  - type: input
+    id: system
+    attributes: { label: Your system, placeholder: "MacBook Air M2, macOS 27, Etere Bridge 0.1" }
+    validations: { required: true }
+  - type: dropdown
+    id: result
+    attributes: { label: How did it go?, options: [It works, It works with a problem, It does not work] }
+    validations: { required: true }
+  - type: textarea
+    id: story
+    attributes: { label: What you did and what happened, description: "Frequency, mode, antenna, and what you heard or saw. Leave out callsigns and locators you do not want public." }
+    validations: { required: true }
+  - type: textarea
+    id: diagnostics
+    attributes: { label: Diagnostics, description: "In Etere Bridge, Copy diagnostics. Optional.", render: text }

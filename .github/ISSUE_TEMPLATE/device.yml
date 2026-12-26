@@ -1,0 +1,20 @@
+name: Ask for a receiver or a radio
+description: It is not in the list, and you would like to use it.
+title: "[Device] "
+labels: [device request]
+body:
+  - type: input
+    id: device
+    attributes: { label: Maker and exact model }
+    validations: { required: true }
+  - type: dropdown
+    id: link
+    attributes: { label: How does it connect?, options: [USB, Ethernet, Wi-Fi, Bluetooth, Serial cable, I do not know] }
+    validations: { required: true }
+  - type: dropdown
+    id: own
+    attributes: { label: Do you own one, and could you try a beta?, options: ["Yes, and I can try", "Yes, but I cannot try", "No, I am thinking of buying it"] }
+    validations: { required: true }
+  - type: textarea
+    id: protocol
+    attributes: { label: Anything about how it talks, description: "A link to the protocol, or to a program that already drives it. Optional." }
