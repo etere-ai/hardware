@@ -22,7 +22,7 @@ being built, and what is missing to add one.
 | RTL-SDR sticks | Network, rtl_tcp | Next version | Not yet |
 | KiwiSDR, Web-888 on your own network | Network, by address | Next version | Not yet |
 | SunSDR | Network, TCI | Next version | Not yet |
-| RTL-SDR sticks, Airspy HF+ | USB on the Mac, through Etere Bridge | Being built | Simulated receiver only |
+| RTL-SDR sticks, Airspy HF+ | USB on the Mac, through [Etere Bridge](https://github.com/etere-ai/etere-bridge) | Beta, [download](https://github.com/etere-ai/etere-bridge/releases) | Simulated receiver only |
 | Airspy HF+, Airspy Mini | USB on the Mac | Being built | Simulated receiver only |
 | Icom radios, without Hamlib | USB cable or network | Being built | Not yet |
 | Hermes-Lite 2, ANAN | Network, OpenHPSDR | Being built | Not yet |
